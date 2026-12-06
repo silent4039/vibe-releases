@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.0.0",
-          "buildVersion": "9",
-          "date": "2026-12-05T21:14:10.962Z",
-          "localizedDescription": "### Update · 5 Dec 2026\n- VIBE for iPhone, with in-app updates\n- Continue as guest, plus a cleaner sign-in with resend code\n- New profiles start as Guest with a simple avatar\n- Cleaner LIVE badges and a tidier sports page\n- Smoother buttons, filters and dropdowns everywhere\n- Cleaner profile header with one stats bar\n\n- Glint-style music with playlists, liked songs and a custom audio player.\n- More shows with season switching and classic football replays.\n- Required email-code accounts with private profile, library and progress sync.\n- Improved profile and live-sports UI.\n- Windows and Android in-app update support preserved.",
-          "downloadURL": "https://github.com/silent4039/vibe-releases/releases/download/v2.0.0/VIBE-2.0.0.ipa",
-          "size": 1000133,
+          "version": "2.2.6",
+          "buildVersion": "24",
+          "date": "2026-12-06T21:02:04.844Z",
+          "localizedDescription": "- Recover stopped streams automatically and keep the current playback position.\n- Refresh expired/denied anime URLs immediately; retain the episode and SUB/DUB choice.\n- Add a Reconnect action when automatic recovery is exhausted.\n- Simplify phone headers, banners and player menus; expand the compact music player for its full controls.\n- Refresh the VIBE mark and platform icons.\n- Add a TV browser video player with fullscreen, remote/phone controls and a hideable playback bar.\n- Prioritise playback over background catalogue requests and prepare Android video networking earlier.\n- Let progressive phone audio and MP4 start before the whole file finishes downloading.\n- Preserve the 2.2.4/2.2.5 casting, live-stream, English-audio and SoundCloud fixes.\n- Download episodes and movies on phones, including video, audio and subtitles, into Library > Downloads.\n- Play completed downloads without internet in the custom anime player, with seek, fullscreen and saved position.\n- Show download progress, cancellation, storage failures and interrupted downloads; keep VIBE open while saving.\n- Load phone player configuration alongside the episode page and reuse the fresh master playlist to reduce startup requests.",
+          "downloadURL": "https://github.com/silent4039/vibe-releases/releases/download/v2.2.6/VIBE-2.2.6.ipa",
+          "size": 1265734,
           "minOSVersion": "16.0"
         }
       ],
