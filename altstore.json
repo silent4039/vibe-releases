@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.6",
-          "buildVersion": "24",
-          "date": "2026-12-06T21:02:04.844Z",
-          "localizedDescription": "- Recover stopped streams automatically and keep the current playback position.\n- Refresh expired/denied anime URLs immediately; retain the episode and SUB/DUB choice.\n- Add a Reconnect action when automatic recovery is exhausted.\n- Simplify phone headers, banners and player menus; expand the compact music player for its full controls.\n- Refresh the VIBE mark and platform icons.\n- Add a TV browser video player with fullscreen, remote/phone controls and a hideable playback bar.\n- Prioritise playback over background catalogue requests and prepare Android video networking earlier.\n- Let progressive phone audio and MP4 start before the whole file finishes downloading.\n- Preserve the 2.2.4/2.2.5 casting, live-stream, English-audio and SoundCloud fixes.\n- Download episodes and movies on phones, including video, audio and subtitles, into Library > Downloads.\n- Play completed downloads without internet in the custom anime player, with seek, fullscreen and saved position.\n- Show download progress, cancellation, storage failures and interrupted downloads; keep VIBE open while saving.\n- Load phone player configuration alongside the episode page and reuse the fresh master playlist to reduce startup requests.",
-          "downloadURL": "https://github.com/silent4039/vibe-releases/releases/download/v2.2.6/VIBE-2.2.6.ipa",
-          "size": 1265734,
+          "version": "2.3.1",
+          "buildVersion": "27",
+          "date": "2026-12-06T23:06:38.652Z",
+          "localizedDescription": "- Keep Sports limited to sports: remove cartoons, COWS webcams, news and comedy from current listings, cached rows and saved cards.\n- Keep actual round-the-clock sports channels, boxing and MMA listings; prefer English sports feeds and exclude explicitly foreign commentary feeds.\n- Default anime to English DUB and English subtitles, with an explicit SUB choice available.\n- Respect audio language tags over misleading display names; prefer confirmed English movie and show feeds.\n- Target actual 1080p by default for shows, movies and anime, and compare movie/show servers in Automatic mode.\n- Add a visible Quality button on phones and desktop, with manual source resolutions and Auto.\n- Add iPhone native HLS quality selection while keeping separate English audio and the playback position.\n- Show the source's real quality limit. Endgame and Dexter S1E1 currently expose 480p/720p on both checked servers; this update cannot create an unavailable 1080p stream.",
+          "downloadURL": "https://github.com/silent4039/vibe-releases/releases/download/v2.3.1/VIBE-2.3.1.ipa",
+          "size": 1277566,
           "minOSVersion": "16.0"
         }
       ],
